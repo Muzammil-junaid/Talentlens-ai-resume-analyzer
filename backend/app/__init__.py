@@ -1,0 +1,1 @@
+"""TalentLens FastAPI backend package."""

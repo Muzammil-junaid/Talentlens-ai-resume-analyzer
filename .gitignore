@@ -1,0 +1,23 @@
+# Node.js / Vite
+node_modules/
+build/
+dist/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# OS & Logs
+.DS_Store
+*.log
+.playwright-cli/

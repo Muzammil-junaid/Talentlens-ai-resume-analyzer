@@ -1,0 +1,6 @@
+{
+  "name": "TalentLens — AI Resume Analyzer",
+  "description": "NLP-powered resume and job description compatibility analyzer using TF-IDF vectorization, cosine similarity, and skill gap extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

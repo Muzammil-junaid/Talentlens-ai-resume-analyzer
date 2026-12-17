@@ -1,0 +1,17 @@
+Senior Full-Stack & Applied ML Engineer
+
+About the Role
+We are looking for a Senior Full-Stack & Applied ML Engineer (5+ years of experience) to build our next-generation Talent Intelligence SaaS platform. You will bridge modern React frontend engineering with production Python NLP and machine learning pipelines.
+
+Core Requirements
+- 5+ years of software engineering experience building production web applications.
+- Strong proficiency in Python, FastAPI, TypeScript, and React.
+- Hands-on experience with NLP, TF-IDF, Cosine Similarity, Scikit-learn, and text classification or ranking pipelines.
+- Experience designing and optimizing REST APIs and PostgreSQL schemas.
+- Proficiency with Docker, Kubernetes, AWS, and CI/CD automation.
+- Solid unit testing and integration testing discipline (Pytest, Playwright, or Jest).
+
+Preferred Qualifications
+- Experience with Tailwind CSS and Recharts for data-dense SaaS analytics dashboards.
+- Familiarity with Redis caching, Elasticsearch, or vector search embeddings (pgvector / FAISS).
+- Background in system design, security best practices (OWASP, input validation), and mentoring engineers.
